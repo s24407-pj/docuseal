@@ -7120,6 +7120,7 @@ pl:
   redirecting_to_provider: Przekierowywanie do %{provider}...
   by_creating_an_account_you_agree_to_our_html: Tworząc konto, akceptujesz naszą <a target="_blank" href="https://www.docuseal.com/privacy">Politykę Prywatności</a> i <a target="_blank" href="https://www.docuseal.com/terms">Regulamin</a>.
   enter_email_to_continue: Wprowadź e-mail, aby kontynuować
+  enter_pdf_password: Wprowadź hasło PDF
   the_code_has_been_sent_to_your_email: Kod został wysłany na Twój e-mail.
   enter_the_verification_code_from_your_email: Wpisz kod weryfikacyjny z Twojego e-maila.
   too_many_attempts: Zbyt wiele prób.
